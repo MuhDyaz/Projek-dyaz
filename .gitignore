@@ -1,0 +1,9 @@
+cclener crck/
+Handbrake/
+Hand_brake.zip
+__pycache__/
+*.pyc
+.env
+*.exe
+*.rar
+.vscode/settings.json

@@ -1,0 +1,16 @@
+[Unit]
+Description=Telegram Bot Service
+After=network.target
+
+[Service]
+Type=simple
+User=botuser
+WorkingDirectory=/home/botuser/wu-bot
+Environment="PATH=/home/botuser/wu-bot/venv/bin"
+EnvironmentFile=/home/botuser/wu-bot/.env
+ExecStart=/home/botuser/wu-bot/venv/bin/python bot_telegram.py
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target

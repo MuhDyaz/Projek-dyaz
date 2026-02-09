@@ -1,0 +1,1 @@
+powershell -Command "$Host.UI.RawUI.VirtualTerminalLevel=1; cls; $d='                        .:^~!!~^:.'; 1..7 | %% { Write-Host (\"`e[38;5;$(($_*30)+16)m$d`e[0m\") };"
